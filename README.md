@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, My Name is Shem Teron 👋
 
-<!--
-**shemteron/shemteron** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a NIELIT student passionate about learning programming and building real-world projects.  
+This GitHub profile is where I share my work, experiments, and everything I'm learning along the way.
 
-Here are some ideas to get you started:
+### 🌱 Currently learning
+- C / C++ / Python  
+- Web development basics  
+- Data structures & algorithms
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Projects I work on
+- Small apps and utilities  
+- College assignments & practice tasks  
+- Personal learning projects
+
+Feel free to check out my repositories!
